@@ -36,6 +36,14 @@ I'm a **BSc Computer Science & Applied Statistics** graduate from the **Universi
 
 ---
 
+### 🧩 Problem Solving & Algorithms
+I regularly practice data structures, algorithms, and complexity optimisation on LeetCode using **Java** (mostly) and **Python**:
+- 🔗 **LeetCode Profile:** [leetcode.com/u/TashyCashy](https://leetcode.com/u/TashyCashy)
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/TashyCashy?theme=light&font=Karma&ext=heatmap)
+
+---
+
 ### 📫 Connect with Me
 - **Email:** natmah1212@gmail.com
 - **Location:** Johannesburg / Cape Town, South Africa
